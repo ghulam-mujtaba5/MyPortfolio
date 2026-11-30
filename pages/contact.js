@@ -42,7 +42,7 @@ export default function ContactPage() {
 
       <header>
         <ThemeToggleIcon />
-        <div className="nav-desktop-wrapper">
+        <div className="nav-desktop-wrapper hide-on-mobile">
           <NavBarDesktop />
         </div>
         <div className="show-on-mobile">

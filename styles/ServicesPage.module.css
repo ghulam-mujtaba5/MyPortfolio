@@ -274,3 +274,25 @@
     transform: translateY(0);
   }
 }
+
+@media (max-width: 768px) {
+  .contentContainer {
+    padding: 5rem 1.25rem 2.5rem;
+  }
+  .heroSection {
+    margin-bottom: 3rem;
+  }
+  .heroTitle {
+    font-size: clamp(1.75rem, 6.5vw, 2.25rem);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+  .servicesGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+  }
+}

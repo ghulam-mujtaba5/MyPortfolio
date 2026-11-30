@@ -7,6 +7,7 @@ import styles from "../styles/ServicesPage.module.css";
 import { Code2, Brain, Smartphone, Database, Calendar, Mail, ArrowRight } from "lucide-react";
 import NavBarDesktop from "../components/NavBar_Desktop/nav-bar";
 import NavBarMobile from "../components/NavBar_Mobile/NavBar-mobile";
+import ThemeToggleIcon from "../components/Icon/gmicon";
 
 const Footer = dynamic(() => import("../components/Footer/Footer"), { ssr: false });
 
@@ -67,6 +68,7 @@ export default function ServicesPage() {
 
       <div className={styles.pageBg}>
         <header>
+          <ThemeToggleIcon />
           <div className="nav-desktop-wrapper hide-on-mobile">
             <NavBarDesktop />
           </div>

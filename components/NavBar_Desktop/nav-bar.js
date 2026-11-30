@@ -134,9 +134,10 @@ const NavBar = () => {
   const hash = mounted ? currentHash : "";
   const path = mounted ? currentPath : "";
 
-  const isProjects = path === "/projects";
+  const isProjects = path === "/projects" || path.startsWith("/projects/");
   const isHome = path === "/" && (hash === "" || hash === "#home-section");
   const isAbout = path === "/about";
+  const isServices = path === "/services";
   const isResume = path === "/resume";
   const isArticles = path === "/insights" || path.startsWith("/insights/");
   const isContact = (path === "/" && hash === "#contact-section") || path === "/contact";
@@ -164,10 +165,17 @@ const NavBar = () => {
     }
   };
 
-  const headerInlineStyle = mounted && theme === "dark" ? {
-    backgroundColor: 'rgba(29, 33, 39, 0.95)',
-    border: '1px solid rgba(0,0,0,0.6)'
-  } : undefined;
+  const headerInlineStyle = mounted
+    ? theme === "dark"
+      ? {
+          backgroundColor: "rgba(29, 33, 39, 0.95)",
+          border: "1px solid rgba(0, 0, 0, 0.6)",
+        }
+      : {
+          backgroundColor: "rgba(248, 250, 252, 0.92)",
+          border: "1px solid rgba(226, 232, 240, 0.95)",
+        }
+    : undefined;
 
   return (
     <header
@@ -193,6 +201,15 @@ const NavBar = () => {
           aria-label="About Ghulam Mujtaba"
         >
           <span className={styles.aboutText}>About</span>
+        </Link>
+
+        {/* Services page */}
+        <Link
+          href="/services"
+          className={`${styles.project} ${isServices ? styles.active : ""} ${styles.navItem}`}
+          aria-label="Services"
+        >
+          <span className={styles.projectText}>Services</span>
         </Link>
       </div>
 

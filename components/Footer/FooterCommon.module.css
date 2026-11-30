@@ -23,7 +23,7 @@
   box-sizing: border-box;
   max-width: 1440px;
   margin: 0 auto;
-  padding: 48px 40px 28px;
+  padding: 48px 40px 44px 80px;
   z-index: 20; /* make sure content sits above the full-bleed background */
 }
 

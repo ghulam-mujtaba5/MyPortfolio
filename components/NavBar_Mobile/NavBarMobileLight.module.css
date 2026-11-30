@@ -16,7 +16,9 @@
 }
 
 .menuContainer {
-  background-color: rgba(232, 235, 238, 0.85);
+  background-color: #ffffff;
+  border-color: rgba(15, 23, 42, 0.12);
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.16);
 }
 
 .menuItem {

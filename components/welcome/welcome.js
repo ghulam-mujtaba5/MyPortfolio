@@ -18,7 +18,7 @@ const Introduction = () => {
   const controls = useAnimation();
 
   const helloTextToDisplay = "Hello, I’m ";
-  const nameTextToDisplay = "GHULAM MUJTABA";
+  const nameTextToDisplay = "Ghulam Mujtaba";
   const descriptionTextToDisplay =
     "Founder of Megicode & CampusAxis. I design and ship full-stack AI products, SaaS platforms, and business systems — from idea to launch.";
 
