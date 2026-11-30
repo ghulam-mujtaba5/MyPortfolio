@@ -19,7 +19,7 @@ import { useScrollTrigger } from "../hooks/useScrollAnimation";
 import { useViewTransition } from "../hooks/useViewTransition";
 import {
   Code2, Brain, Palette,
-  MapPin, Mail, Github, Linkedin,
+  Mail, Github, Linkedin,
   ArrowRight,
 } from "lucide-react";
 import { MAIN_SECTIONS } from "../constants/navigation";
@@ -216,9 +216,6 @@ export default function AboutPage() {
         <ScrollReveal animation="fadeInUp" width="100%">
           <section className={common.hero} aria-labelledby="about-hero-title">
             <div className={common.heroContent}>
-              <p className={`${common.heroEyebrow} ${t.heroEyebrow}`}>
-                <MapPin size={12} /> {scraped.location || "Lahore, Pakistan"}
-              </p>
               <h1 id="about-hero-title" className={`${common.heroName} ${t.heroName}`}>
                 GHULAM MUJTABA
               </h1>
