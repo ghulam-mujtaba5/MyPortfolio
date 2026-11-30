@@ -1,7 +1,6 @@
 import SEO, { breadcrumbSchema, webPageSchema } from "../components/SEO";
 import NavBarDesktop from "../components/NavBar_Desktop/nav-bar";
 import NavBar from "../components/NavBar_Mobile/NavBar-mobile";
-import ThemeToggleIcon from "../components/Icon/gmicon";
 import Footer from "../components/Footer/Footer";
 
 import React, { useMemo } from "react";
@@ -59,13 +58,8 @@ const PrivacyPolicy = () => {
         }}
       >
         <header>
-          <ThemeToggleIcon />
-          <div className="nav-desktop-wrapper hide-on-mobile">
-            <NavBarDesktop />
-          </div>
-          <div className="show-on-mobile">
-            <NavBar sections={sections} />
-          </div>
+          <nav><NavBarDesktop /></nav>
+          <nav><NavBar sections={sections} /></nav>
         </header>
         <main className={`${styles.privacyMain} ${themeClass}`}>
           <section

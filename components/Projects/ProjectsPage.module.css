@@ -155,10 +155,10 @@
 
 @media (max-width: 600px) {
   .heroTitle {
-    font-size: clamp(1.85rem, 7vw, 2.35rem);
+    font-size: 1.2rem;
   }
   .heroSub {
-    font-size: 1.05rem;
+    font-size: 0.98rem;
   }
 }
 

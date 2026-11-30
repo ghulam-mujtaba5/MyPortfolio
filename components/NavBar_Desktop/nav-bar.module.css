@@ -91,13 +91,13 @@
 
 .homeText {
     position: relative;
-    font-size: inherit;
+    font-size: 20px;
     letter-spacing: -0.01em;
     display: inline-block;
     font-family: "Open Sans", sans-serif;
     color: #fff;
     text-align: left;
-    white-space: nowrap;
+    min-width: 59px;
     text-decoration: none !important;
 }
 
@@ -105,7 +105,7 @@
 .home {
     cursor: pointer;
     border: 0;
-    padding: 12px clamp(12px, 1.5vw, 24px);
+    padding: 20px 40px;
     background-color: transparent;
     border-radius: 60px;
     overflow: hidden;
@@ -164,7 +164,7 @@
     position: relative;
     letter-spacing: -0.01em;
     display: inline-block;
-    white-space: nowrap;
+    min-width: 56px;
 }
 
 /* Styles for the About section */
@@ -175,7 +175,7 @@
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    padding: 12px clamp(12px, 1.5vw, 24px);
+    padding: 20px 40px;
     animation: fadeInDown var(--duration-normal, 0.3s) var(--ease-out, ease-out)
         50ms both;
 }
@@ -245,9 +245,8 @@
 /* Logo and Name Animation container */
 .logoAnimation {
     border-radius: 60px;
-    padding: 10px 18px;
-    gap: 10px;
-    flex-shrink: 0;
+    padding: 12px 24px;
+    gap: 12px;
     cursor: pointer;
     overflow: visible;
     display: flex;
@@ -269,7 +268,6 @@
 /* Typography container for the name */
 .typo {
     overflow: visible;
-    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -288,8 +286,7 @@
     align-items: center;
     justify-content: flex-start;
     position: relative;
-    flex-shrink: 0;
-    overflow: visible;
+    overflow: hidden;
 }
 
 /* Name entrance animation */
@@ -306,9 +303,6 @@
 .nameIcon {
     height: 20px;
     width: 190px;
-    min-width: 190px;
-    flex-shrink: 0;
-    object-fit: contain;
     position: relative;
     display: block;
     transition:
@@ -337,7 +331,7 @@
     position: relative;
     letter-spacing: -0.01em;
     display: inline-block;
-    white-space: nowrap;
+    min-width: 74px;
 }
 
 /* Styles for the Resume section */
@@ -348,7 +342,7 @@
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    padding: 12px clamp(12px, 1.5vw, 24px);
+    padding: 20px 40px;
     animation: fadeInDown var(--duration-normal, 0.3s) var(--ease-out, ease-out)
         150ms both;
 }
@@ -358,7 +352,7 @@
     position: relative;
     letter-spacing: -0.01em;
     display: inline-block;
-    white-space: nowrap;
+    min-width: 64px;
 }
 
 /* Styles for the Project section */
@@ -369,7 +363,7 @@
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    padding: 12px clamp(12px, 1.5vw, 24px);
+    padding: 20px 40px;
     animation: fadeInDown var(--duration-normal, 0.3s) var(--ease-out, ease-out)
         200ms both;
 }
@@ -379,7 +373,7 @@
     position: relative;
     letter-spacing: -0.01em;
     display: inline-block;
-    white-space: nowrap;
+    min-width: 71px;
 }
 
 /* Styles for the Contact section */
@@ -395,32 +389,40 @@
     border-radius: 60px;
     overflow: hidden;
     justify-content: center;
-    padding: 12px clamp(14px, 1.6vw, 26px);
+    padding: 20px 40px;
     animation: fadeInDown var(--duration-normal, 0.3s) var(--ease-out, ease-out)
         250ms both;
 }
 
 /* Styles for the header container */
 .header {
-    width: calc(100% - 40px);
+    flex: 1;
     border-radius: 50px;
+    /* Use a slightly more opaque background in dark mode to avoid visible
+       contrast seams against the page background when backdrop-filter is
+       applied behind the element. The base page background is #1d2127
+       (rgb(29,33,39)). */
     background-color: rgba(29, 33, 39, 0.95);
     backdrop-filter: saturate(160%) blur(12px);
     -webkit-backdrop-filter: saturate(160%) blur(12px);
+    /* Darker border to blend with dark backgrounds instead of a light
+       translucent border which can create a visible band. */
     border: 1px solid rgba(0, 0, 0, 0.5);
     box-shadow:
         0 1px 0 rgba(0, 0, 0, 0.25) inset,
         0 6px 18px -8px rgba(0, 0, 0, 0.55);
     box-sizing: border-box;
     justify-content: space-between;
-    padding: 6px 12px;
+    padding: 0 10px;
+    /* Sticky so the navbar actually stays visible while scrolling — required
+       for the show/hide-on-scroll JS to do anything observable. */
     position: sticky;
     top: 12px;
-    z-index: 1000;
+    z-index: 1000; /* raised to sit above page content (fix dark-mode overlap) */
     max-width: 100%;
-    gap: 8px;
+    gap: 10px;
     text-align: left;
-    font-size: clamp(15px, 1.2vw, 18px);
+    font-size: 20px;
     color: #fff;
     font-family: "Open Sans", sans-serif;
     margin: 12px 20px 0;
@@ -660,7 +662,7 @@ html[data-theme="dark"] .header,
     .resume,
     .project,
     .contact {
-        padding: 10px 12px;
+        padding: 16px 24px;
     }
 
     .homeText,
@@ -668,24 +670,23 @@ html[data-theme="dark"] .header,
     .resumeText,
     .projectText,
     .contactText {
-        font-size: 14px;
+        font-size: 16px;
         min-width: auto;
     }
 
     .logoAnimation {
-        padding: 8px 10px;
+        padding: 10px 16px;
         gap: 8px;
     }
 
     .nameIcon {
-        width: 140px;
-        min-width: 140px;
+        width: 150px;
         height: 16px;
     }
 
     .logoIcon {
-        width: 36px;
-        height: 36px;
+        width: 40px;
+        height: 40px;
     }
 }
 

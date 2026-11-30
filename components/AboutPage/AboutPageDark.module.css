@@ -12,8 +12,7 @@
 }
 
 .heroName {
-  color: var(--text-primary, #e6edf3);
-  text-shadow: 0 18px 38px rgba(69, 115, 223, 0.24);
+  color: #f9fafb;
 }
 
 .heroRoleItem {
@@ -25,7 +24,7 @@
 }
 
 .heroSocialLink {
-  color: #9ca3af;
+  color: #6b7280;
 }
 
 .heroSocialLink:hover {

@@ -89,9 +89,9 @@ const ventures = [
 const timeline = [
   {
     title: "Founder",
-    org: "Megicode",
+    org: "MegiCode",
     type: "work",
-    period: "2025 \u2014 Present",
+    period: "2023 \u2014 Present",
     logoDark: "/megicode-logo-square-darkscreen.png",
     logoLight: "/megicode-logo-square-lightscreen.png",
     description:
@@ -203,7 +203,7 @@ export default function AboutPage() {
 
       <header>
         <ThemeToggleIcon />
-        <div className="nav-desktop-wrapper hide-on-mobile">
+        <div className="nav-desktop-wrapper">
           <NavBarDesktop />
         </div>
         <div className="show-on-mobile">
@@ -276,7 +276,7 @@ export default function AboutPage() {
                 has grown into founding a software company and shipping products used by real people.
               </p>
               <p>
-                I founded Megicode to build digital products for clients, created CampusAxis — started from COMSATS student problems and expanded into a Pakistani university platform covering 260+ universities — and built MegiLance &mdash;
+                I founded MegiCode to build digital products for clients, created CampusAxis — started from COMSATS student problems and expanded into a Pakistani university platform covering 260+ universities — and built MegiLance &mdash;
                 an AI-powered freelancing platform &mdash; as my final year project. Running these
                 alongside my studies taught me more about product thinking, deadlines, and user needs
                 than any classroom could.

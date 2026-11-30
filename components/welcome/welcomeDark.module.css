@@ -14,7 +14,7 @@
 
 .ghulamMujtaba {
   color: var(--text-primary, #e6edf3); /* Dark mode text color */
-  text-shadow: 0 18px 38px rgba(69, 115, 223, 0.24);
+  text-shadow: 0 18px 38px rgba(69, 115, 223, 0.22);
 }
 
 .paragraph {
