@@ -46,11 +46,28 @@
 .heroName {
   margin: 0 0 1.5rem;
   font-family: "Open Sans", sans-serif;
-  font-size: 4.25rem;
-  font-weight: 800;
+  font-size: clamp(3.25rem, 4.4vw, 4.1rem);
+  font-weight: 650;
   line-height: 1;
-  letter-spacing: -0.03em;
+  letter-spacing: 0;
   white-space: nowrap;
+  display: inline-block;
+  width: fit-content;
+  background-image: linear-gradient(
+    to right,
+    var(--brand-primary, #4573df),
+    var(--brand-primary-light, #5a86e6)
+  );
+  background-repeat: no-repeat;
+  background-size: 0% 4px;
+  background-position: 0 97%;
+  transition: background-size 0.35s var(--ease-standard, ease);
+  padding-bottom: 4px;
+}
+
+.heroName:hover,
+.hero:hover .heroName {
+  background-size: 100% 4px;
 }
 
 .heroRoles {
@@ -675,8 +692,11 @@
   }
 
   .heroName {
-    font-size: 2.5rem;
-    white-space: normal;
+    font-size: clamp(20px, 7vw, 30px);
+    font-weight: 600;
+    white-space: nowrap;
+    text-shadow: none;
+    align-self: center;
   }
 
   .heroRoles {
@@ -812,7 +832,7 @@
 /* Tablet */
 @media (min-width: 769px) and (max-width: 1024px) {
   .heroName {
-    font-size: 3.5rem;
+    font-size: clamp(2.25rem, 4.4vw, 3.5rem);
   }
 
   .expertiseGrid {
@@ -824,6 +844,7 @@
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   .avatar,
+  .heroName,
   .heroSocialLink,
   .expertiseCard,
   .expertiseIcon,

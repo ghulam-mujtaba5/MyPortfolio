@@ -220,7 +220,7 @@ export default function AboutPage() {
                 <MapPin size={12} /> {scraped.location || "Lahore, Pakistan"}
               </p>
               <h1 id="about-hero-title" className={`${common.heroName} ${t.heroName}`}>
-                Ghulam Mujtaba
+                GHULAM MUJTABA
               </h1>
               <ul className={common.heroRoles} aria-label="Positioning">
                 <li className={`${common.heroRoleItem} ${t.heroRoleItem}`}>Founder — Megicode &amp; CampusAxis</li>
