@@ -1,21 +1,22 @@
 /* LanguagesDark.module.css */
 .section {
   background-color: transparent;
-  color: #e0e0e0;
+  color: #f3f4f6;
 }
 
 .categoryBlock {
-  background: rgba(39, 44, 52, 0.76);
-  border: 1px solid rgba(126, 179, 255, 0.12);
-  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.22);
+  background: #272c34;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.24);
 }
 
 .langCard {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: #1d2127;
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .langCard:hover {
-  box-shadow: 0 4px 16px rgba(69, 115, 223, 0.18);
-  background: rgba(69, 115, 223, 0.06);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
+  border-color: rgba(126, 179, 255, 0.32);
+  background: #2e343e;
 }

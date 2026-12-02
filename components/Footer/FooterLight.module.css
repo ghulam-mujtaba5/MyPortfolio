@@ -1,9 +1,9 @@
 /* FooterLight.module.css */
 .footerBackground {
-  background-color: var(--bg-subtle, #e8ebee);
-  border-top: 1px solid var(--border-subtle, rgba(0, 0, 0, 0.08));
+  background-color: #e8ebee;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
 
 .footer {
-  color: var(--text-primary, #374151);
+  color: #1f2937;
 }

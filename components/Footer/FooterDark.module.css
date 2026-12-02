@@ -1,8 +1,8 @@
 .footerBackground {
-  background-color: var(--bg-subtle, #151b24);
-  border-top: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.08));
+  background-color: #1d2127;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .footer {
-  color: var(--text-primary, #e6edf3);
+  color: #e6edf3;
 }

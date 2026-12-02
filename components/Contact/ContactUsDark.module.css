@@ -4,23 +4,15 @@
 
 /* Absolute Positioned Components */
 .contactFormBackground {
-  /* Same brand-blue glow treatment as the footer directly below it, so the
-     two sections read as one continuous branded surface instead of two
-     different flat darks. */
-  background-color: var(--bg-subtle, #151b24);
-  background-image: radial-gradient(
-    1200px 500px at 50% 0%,
-    var(--brand-primary-muted, rgba(79, 140, 255, 0.15)),
-    transparent 70%
-  );
+  background-color: #1d2127;
 }
 
 .nameInput,
 .emailInput,
 .messageInput {
-  border: 1px solid var(--border-default, #263241);
-  background-color: var(--bg-elevated, #19212c);
-  color: var(--text-primary, #e6edf3);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background-color: #272c34;
+  color: #e6edf3;
 }
 
 .sendButtonBorder {
@@ -48,7 +40,7 @@
 .darkModeButtonBorder {
   box-shadow: 0px 0px 14px rgba(0, 0, 0, 0.13);
 
-  background-color: var(--bg-subtle, #151b24);
+  background-color: #1d2127;
 }
 
 .buttonState {
@@ -90,20 +82,20 @@
 /* Media query for screens of width 430px and height 932px */
 @media (max-width: 768px) {
   .contactSection {
-    background-color: var(--bg-subtle, #151b24);
+    background-color: #1d2127;
   }
 
   /* Adjust contact form for mobile */
   .contactForm {
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.4); /* Shadow effect for dark screens */
-    background-color: var(--bg-subtle, #151b24);
+    background-color: #272c34;
   }
 
   /* Adjust input fields for mobile */
   .nameInput,
   .emailInput,
   .messageInput {
-    border: 1px solid var(--border-default, #263241);
+    border: 1px solid rgba(255, 255, 255, 0.12);
   }
 
   /* Adjust send button for mobile */

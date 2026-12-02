@@ -5,7 +5,7 @@
 }
 
 .skillsTitle {
-  color: #e0e0e0;
+  color: #f3f4f6;
 }
 
 .rowLabel {
@@ -17,23 +17,23 @@
 }
 
 .skillCard {
-  background: rgba(39, 44, 52, 0.78);
-  border: 1px solid rgba(126, 179, 255, 0.11);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  background: #272c34;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
 }
 
 .skillCard:hover {
-  background: #2d3340;
-  border-color: rgba(126, 179, 255, 0.28);
-  box-shadow: 0 16px 38px rgba(69, 115, 223, 0.24);
+  background: #2e343e;
+  border-color: rgba(126, 179, 255, 0.32);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.32);
 }
 
 .skillCard:focus-visible {
-  background: #2d3340;
-  border-color: rgba(126, 179, 255, 0.42);
-  box-shadow: 0 0 0 3px rgba(126, 179, 255, 0.14), 0 8px 24px rgba(69, 115, 223, 0.2);
+  background: #2e343e;
+  border-color: #4f8cff;
+  box-shadow: 0 0 0 3px rgba(79, 140, 255, 0.28), 0 8px 24px rgba(0, 0, 0, 0.28);
 }
 
 .skillName {
-  color: #c8d4e8;
+  color: #e6edf3;
 }

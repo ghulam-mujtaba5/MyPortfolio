@@ -35,8 +35,8 @@
 }
 
 :global([data-theme="dark"]) .card {
-  background: var(--bg-elevated, #19212c);
-  border-color: rgba(126, 179, 255, 0.12);
+  background: #272c34;
+  border-color: rgba(255, 255, 255, 0.1);
 }
 
 :global([data-theme="dark"]) .card:hover {

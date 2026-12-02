@@ -1,39 +1,44 @@
 /* Skills section title */
 .skillsTitle {
-  color: var(--text-primary, #1f2937);
+  color: var(--ink-display, #0f1b33);
 }
 
 /* Individual skill card */
 .skillCard {
-  background-color: var(--bg-subtle, #e8ebee); /* Background color of the skill card */
+  background-color: var(--bg-elevated, #ffffff);
+  border: 1px solid var(--border-default, #dbe2ea);
+  box-shadow: var(--shadow-card);
 }
 
 /* Specific styles for UI & UX Designing card */
 .uiuxCard {
-  background-color: var(--bg-subtle, #e8ebee); /* Light blue background */
-  border: 2px solid var(--success, #10b981); /* Green border */
+  background-color: var(--bg-elevated, #ffffff);
+  border: 1.5px solid var(--brand-primary, #4573df);
+  box-shadow: var(--shadow-card);
 }
 
 /* Specific styles for Development card */
 .developmentCard {
-  background-color: var(--bg-subtle, #e8ebee); /* Light grey background */
-  border: 2px solid var(--warning, #f59e0b); /* Orange border */
+  background-color: var(--bg-elevated, #ffffff);
+  border: 1.5px solid var(--cta-accent, #d9480f);
+  box-shadow: var(--shadow-card);
 }
 
 /* Specific styles for Data Science & AI card */
 .dataScienceCard {
-  background-color: var(--bg-subtle, #e8ebee); /* Light yellow background */
-  border: 2px solid var(--brand-primary, #4573df); /* Blue border */
+  background-color: var(--bg-elevated, #ffffff);
+  border: 1.5px solid var(--brand-primary, #4573df);
+  box-shadow: var(--shadow-card);
 }
 
 /* Header styling */
 .header {
-  color: var(--text-primary, #1f2937);
+  color: var(--ink-display, #0f1b33);
 }
 
 /* Container for skill name and progress bar */
 .skillNameContainer {
-  background-color: var(--bg-subtle, #e8ebee); /* Background color for the skill name container */
+  background-color: var(--bg-muted, #f2f5f9);
 }
 
 /* Media query for smaller screens */
