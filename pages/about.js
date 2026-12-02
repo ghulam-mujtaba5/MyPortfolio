@@ -14,7 +14,6 @@ import light from "../components/AboutPage/AboutPageLight.module.css";
 import dark from "../components/AboutPage/AboutPageDark.module.css";
 import { useTheme } from "../context/ThemeContext";
 import ScrollReveal from "../components/AnimatedUI/ScrollReveal";
-import { Tooltip } from "../components/Popover/Popover";
 import { useScrollTrigger } from "../hooks/useScrollAnimation";
 import { useViewTransition } from "../hooks/useViewTransition";
 import {
@@ -244,16 +243,6 @@ export default function AboutPage() {
                   className={common.avatar}
                   width={200}
                   height={200}
-                />
-                <Tooltip
-                  content="Open to new opportunities and collaborations"
-                  placement="top"
-                  trigger={
-                    <span className={`${common.avatarBadge} ${t.avatarBadge}`}>
-                      <span className={common.statusDot} />
-                      Available
-                    </span>
-                  }
                 />
               </div>
             </div>
