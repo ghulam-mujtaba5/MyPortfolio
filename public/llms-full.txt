@@ -10,8 +10,10 @@
 
 - **Full Name**: Ghulam Mujtaba
 - **Profession**: Full Stack Developer · Data Scientist · AI/ML Specialist · Technical Founder
-- **Location**: Lahore, Punjab, Pakistan
-- **Email**: ghulammujtaba1005@gmail.com
+- **Location**: Lahore, Punjab, Pakistan (Remote-ready globally)
+- **Primary Email**: hello@ghulammujtaba.com
+- **Alternate Email**: ghulammujtaba1005@gmail.com
+- **Book a 30-min Call**: https://calendly.com/ghulammujtaba/30min
 - **Portfolio**: https://ghulammujtaba.com
 - **LinkedIn**: https://www.linkedin.com/in/ghulamujtabaofficial
 - **GitHub**: https://github.com/ghulam-mujtaba5
@@ -188,6 +190,21 @@ CampusAxis (https://campusaxis.pk) is a university platform for Pakistan, co-fou
 
 ---
 
+## AI Agent, WebMCP & MCP Discovery
+
+Ghulam Mujtaba's portfolio exposes machine-readable interfaces for AI search engines, recruiters' AI assistants, and autonomous browser agents:
+
+- **MCP Server Card**: https://ghulammujtaba.com/.well-known/mcp.json
+- **Remote MCP Endpoint (Streamable HTTP, JSON-RPC 2.0, read-only, no auth required)**: https://ghulammujtaba.com/api/mcp
+  - Tools: `get_developer_profile`, `search_projects`, `search_articles`, `list_services`, `evaluate_opportunity_fit`, `get_resume_and_contact`
+  - Resources: `portfolio://profile`, `portfolio://services`, `portfolio://routes`
+- **Browser WebMCP (`document.modelContext` / `navigator.modelContext`)**: Registers live client-side tools (`get_developer_profile`, `search_portfolio`, `list_services`, `evaluate_opportunity_fit`, `navigate_portfolio`, `prepare_contact_inquiry`) plus declarative HTML form tools (`send_contact_inquiry` on `/contact` and home contact section, `search_portfolio_content` on `/search`).
+- **XML Sitemap**: https://ghulammujtaba.com/sitemap.xml
+- **RSS Feed**: https://ghulammujtaba.com/feed.xml
+- **Resume API**: https://ghulammujtaba.com/api/resume
+
+---
+
 ## Social & Professional Profiles
 
 - Portfolio: https://ghulammujtaba.com
@@ -196,8 +213,13 @@ CampusAxis (https://campusaxis.pk) is a university platform for Pakistan, co-fou
 - Instagram: https://www.instagram.com/ghulamujtabaofficial/
 - Megicode: https://www.megicode.com
 - CampusAxis: https://campusaxis.pk
+- MegiLance: https://megilance.site
 - Topmate: https://topmate.io/ghulam_mujtaba
+- Calendly: https://calendly.com/ghulammujtaba/30min
 - Coursera: https://www.coursera.org/learner/ghulammujtaba
+- Kaggle: https://www.kaggle.com/ghulamujtaba
+- LeetCode: https://leetcode.com/u/ghulam-mujtaba/
+- Stack Overflow: https://stackoverflow.com/users/27756536/ghulam-mujtaba
 - Behance: https://www.behance.net/ghulam_mujtaba
 - Crunchbase: https://www.crunchbase.com/person/ghulam-mujtaba-d39b
 - Devpost: https://devpost.com/ghulam-mujtaba5
@@ -205,4 +227,4 @@ CampusAxis (https://campusaxis.pk) is a university platform for Pakistan, co-fou
 
 ---
 
-*Last updated: 2026-06-26*
+*Last updated: 2026-12-02*

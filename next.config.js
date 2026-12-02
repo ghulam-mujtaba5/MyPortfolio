@@ -138,7 +138,7 @@ const nextConfig = {
   },
   async headers() {
     return [
-      // Cache public pages (exclude admin and API)
+      // Cache public pages (exclude admin and API) + expose AI/MCP discovery headers
       {
         source: "/((?!admin|api).*)",
         headers: [
@@ -146,6 +146,36 @@ const nextConfig = {
             key: "Cache-Control",
             value: "public, s-maxage=3600, stale-while-revalidate=86400",
           },
+          {
+            key: "Link",
+            value: '</llms.txt>; rel="llms", </.well-known/mcp.json>; rel="mcp"',
+          },
+        ],
+      },
+      // Machine-readable MCP discovery manifest
+      {
+        source: "/.well-known/mcp.json",
+        headers: [
+          { key: "Content-Type", value: "application/json; charset=utf-8" },
+          { key: "Access-Control-Allow-Origin", value: "*" },
+          { key: "Cache-Control", value: "public, max-age=3600, stale-while-revalidate=86400" },
+        ],
+      },
+      // LLM context files with CORS for browser/agent tooling
+      {
+        source: "/llms.txt",
+        headers: [
+          { key: "Content-Type", value: "text/plain; charset=utf-8" },
+          { key: "Access-Control-Allow-Origin", value: "*" },
+          { key: "Cache-Control", value: "public, max-age=3600, stale-while-revalidate=86400" },
+        ],
+      },
+      {
+        source: "/llms-full.txt",
+        headers: [
+          { key: "Content-Type", value: "text/plain; charset=utf-8" },
+          { key: "Access-Control-Allow-Origin", value: "*" },
+          { key: "Cache-Control", value: "public, max-age=3600, stale-while-revalidate=86400" },
         ],
       },
       // Prevent indexing of internal search results pages

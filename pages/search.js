@@ -54,8 +54,24 @@ export default function SearchPage({ q, page, limit, articleResults, projectResu
         </header>
         <main id="main-content" className={styles.searchMain}>
           <h1 className={styles.searchTitle}>Search</h1>
-          <form role="search" method="GET" action="/search" className={styles.searchForm}>
-            <input type="search" name="q" defaultValue={q} placeholder="Search articles or projects" aria-label="Search term" className={styles.searchInput} />
+          <form
+            role="search"
+            method="GET"
+            action="/search"
+            className={styles.searchForm}
+            toolname="search_portfolio_content"
+            tooldescription="Search Ghulam Mujtaba's published projects and technical articles by keyword."
+          >
+            <input
+              type="search"
+              name="q"
+              defaultValue={q}
+              placeholder="Search articles or projects"
+              aria-label="Search term"
+              toolparamtitle="Search Query"
+              toolparamdescription="Keyword or technology to search across projects and articles."
+              className={styles.searchInput}
+            />
             <button type="submit" className={styles.searchButton}>Search</button>
           </form>
 

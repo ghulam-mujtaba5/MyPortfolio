@@ -112,9 +112,16 @@ export default function SEO({
       <link rel="alternate" hrefLang="en" href={canonical || url} />
       <link rel="alternate" hrefLang="x-default" href={canonical || url} />
 
-      {/* ═══════════ LLM / AI Discovery (llms.txt standard) ═══════════ */}
+      {/* ═══════════ LLM / AI & MCP Discovery (llms.txt + WebMCP / MCP) ═══════════ */}
       <link rel="llms" href="https://ghulammujtaba.com/llms.txt" />
       <link rel="llms-full" href="https://ghulammujtaba.com/llms-full.txt" />
+      <link rel="mcp" href="https://ghulammujtaba.com/.well-known/mcp.json" />
+      <link
+        rel="alternate"
+        type="application/mcp+json"
+        title="Ghulam Mujtaba Portfolio MCP Server"
+        href="https://ghulammujtaba.com/.well-known/mcp.json"
+      />
 
       {/* ═══════════ DNS Prefetch & Preconnect ═══════════ */}
       <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
@@ -198,6 +205,29 @@ export function personSchema(overrides = {}) {
     jobTitle: "Founder & Technical Co-founder · Full Stack + AI",
     email: "mailto:ghulammujtaba1005@gmail.com",
     telephone: "+923177107849",
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "hiring and consulting inquiries",
+        email: "hello@ghulammujtaba.com",
+        url: `${SITE_URL}/contact`,
+        availableLanguage: ["English", "Urdu"],
+      },
+      {
+        "@type": "ContactPoint",
+        contactType: "project discovery call",
+        url: "https://calendly.com/ghulammujtaba/30min",
+        availableLanguage: ["English", "Urdu"],
+      },
+    ],
+    seeks: [
+      {
+        "@type": "Demand",
+        name: "Full-Stack Software Engineer & AI/ML Engineer Roles",
+        description:
+          "Open to full-time Software Engineer, Full-Stack Engineer, AI/ML Engineer, and Product Engineer roles (Remote globally or Hybrid/On-site in Lahore), as well as startup MVP and AI consulting engagements via Megicode.",
+      },
+    ],
     address: {
       "@type": "PostalAddress",
       addressLocality: "Lahore",
@@ -222,8 +252,12 @@ export function personSchema(overrides = {}) {
       "https://medium.com/@ghulam-mujtaba",
       "https://www.megicode.com",
       "https://campusaxis.pk",
+      "https://megilance.site",
       "https://topmate.io/ghulam_mujtaba",
       "https://www.coursera.org/learner/ghulammujtaba",
+      "https://www.kaggle.com/ghulamujtaba",
+      "https://leetcode.com/u/ghulam-mujtaba/",
+      "https://stackoverflow.com/users/27756536/ghulam-mujtaba",
       "https://www.behance.net/ghulam_mujtaba",
       "https://www.indiehackers.com/ghulammujtaba",
       "https://www.crunchbase.com/person/ghulam-mujtaba-d39b",

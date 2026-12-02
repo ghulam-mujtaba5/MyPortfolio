@@ -1,7 +1,11 @@
 import React from "react";
 import dynamic from "next/dynamic";
 import { useTheme } from "../context/ThemeContext";
-import SEO, { breadcrumbSchema, professionalServiceSchema } from "../components/SEO";
+import SEO, {
+  breadcrumbSchema,
+  professionalServiceSchema,
+  speakableSchema,
+} from "../components/SEO";
 import { MAIN_SECTIONS } from "../constants/navigation";
 import styles from "../styles/ServicesPage.module.css";
 import { Code2, Brain, Smartphone, Database, Calendar, Mail, ArrowRight } from "lucide-react";
@@ -12,24 +16,28 @@ const Footer = dynamic(() => import("../components/Footer/Footer"), { ssr: false
 
 const servicesList = [
   {
+    id: "web-development",
     icon: <Code2 size={32} />,
     title: "Full-Stack Web Development",
     description: "End-to-end, high-performance web applications built with Next.js, React, Node.js, and MongoDB. Specializing in secure, scalable MERN stack apps, startup MVPs, and customized workflows.",
     tech: ["Next.js", "React", "Node.js", "Express", "MongoDB", "TypeScript", "PostgreSQL"]
   },
   {
+    id: "ai-solutions",
     icon: <Brain size={32} />,
     title: "Custom AI & Chatbot Development",
     description: "Integrating advanced generative AI capabilities into business portals. Designing RAG chatbot setups, prompt engineering pipelines, LLM fine-tuning, and automated workflows to save hundreds of operational hours.",
     tech: ["OpenAI API", "LangChain", "Vector DBs", "RAG Pipeline", "FastAPI", "Python", "LlamaIndex"]
   },
   {
+    id: "mobile-development",
     icon: <Smartphone size={32} />,
     title: "Cross-Platform Mobile Apps",
     description: "Building responsive, modern iOS and Android mobile applications using React Native and Flutter. Supporting clean state management, offline storage, push notifications, and native hardware features.",
     tech: ["React Native", "Flutter", "Redux", "Firebase", "SQLite", "App Store Deployments"]
   },
   {
+    id: "data-science",
     icon: <Database size={32} />,
     title: "Data Science & Analytics",
     description: "Processing complex datasets into actionable business dashboards. Expertise in regression models, NLP classification pipelines, Google Analytics integrations, data extraction, and visual reports.",
@@ -43,6 +51,10 @@ export default function ServicesPage() {
 
   const servicesJsonLd = [
     professionalServiceSchema(),
+    speakableSchema({
+      url: "https://ghulammujtaba.com/services",
+      cssSelectors: ["h1", "h2", "p"],
+    }),
     breadcrumbSchema([
       { name: "Home", url: "https://ghulammujtaba.com/" },
       { name: "Services", url: "https://ghulammujtaba.com/services" }
@@ -87,7 +99,7 @@ export default function ServicesPage() {
 
           <section className={styles.servicesGrid}>
             {servicesList.map((service, index) => (
-              <div key={index} className={styles.serviceCard}>
+              <div key={index} id={service.id} className={styles.serviceCard}>
                 <div className={styles.iconWrapper}>
                   {service.icon}
                 </div>

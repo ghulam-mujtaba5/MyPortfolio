@@ -195,6 +195,40 @@ const ContactSection = ({
     return () => window.removeEventListener("mousemove", handleMouseMove);
   }, []);
 
+  // Support WebMCP prepare_contact_inquiry prefill events (human-in-the-loop review before submit)
+  useEffect(() => {
+    const handleWebMcpPrefill = (event) => {
+      const detail = event?.detail || {};
+      if (detail.intent === "hire" || detail.intent === "project") {
+        setIntent(detail.intent);
+      }
+      if (typeof detail.name === "string" && detail.name.trim()) {
+        const v = detail.name.trim();
+        setName(v);
+        setValidFields((prev) => ({ ...prev, name: validateName(v) }));
+      }
+      if (typeof detail.email === "string" && detail.email.trim()) {
+        const v = detail.email.trim();
+        setEmailInput(v);
+        setValidFields((prev) => ({ ...prev, email: validateEmail(v) }));
+      }
+      if (typeof detail.message === "string" && detail.message.trim()) {
+        const v = detail.message.trim();
+        setMessage(v);
+        setValidFields((prev) => ({ ...prev, message: validateMessage(v) }));
+      }
+      if (typeof detail.roleType === "string") setRoleType(detail.roleType);
+      if (typeof detail.budget === "string") setBudget(detail.budget);
+      if (typeof detail.timeline === "string") setTimeline(detail.timeline);
+      setError(null);
+      setResponse(null);
+      formRef.current?.scrollIntoView?.({ behavior: "smooth", block: "center" });
+    };
+
+    window.addEventListener("webmcp:prefill-contact", handleWebMcpPrefill);
+    return () => window.removeEventListener("webmcp:prefill-contact", handleWebMcpPrefill);
+  }, [validateName, validateEmail, validateMessage]);
+
   return (
     <section
       className={`${commonStyles.contactSection} ${themeStyles.contactSection}`}
@@ -217,6 +251,8 @@ const ContactSection = ({
         className={`${commonStyles.contactForm} ${themeStyles.contactForm} ${animationStyles.formWrapper}`}
         onSubmit={handleSubmit}
         aria-label="Contact form"
+        toolname="send_contact_inquiry"
+        tooldescription="Prepare a hiring or project inquiry message for Ghulam Mujtaba (Full Stack Developer, AI Specialist, Founder of Megicode). Populates the form for human review before sending."
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: false, amount: 0.1 }}
@@ -337,6 +373,8 @@ const ContactSection = ({
           id="name"
           placeholder="Enter your name"
           autoComplete="name"
+          toolparamtitle="Sender Name"
+          toolparamdescription="Full name of the person or recruiter reaching out."
           value={name}
           onChange={handleNameChange}
           required
@@ -355,6 +393,8 @@ const ContactSection = ({
           id="email"
           placeholder="Enter your email"
           autoComplete="email"
+          toolparamtitle="Sender Email"
+          toolparamdescription="Reply-to email address for Ghulam Mujtaba to respond."
           value={emailInput}
           onChange={handleEmailChange}
           required
@@ -372,6 +412,8 @@ const ContactSection = ({
           id="message"
           placeholder="Type your message here..."
           autoComplete="off"
+          toolparamtitle="Inquiry Message"
+          toolparamdescription="Details about the engineering role, project scope, or collaboration request."
           value={message}
           onChange={handleMessageChange}
           required

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.ghulammujtaba/portfolio",
+  "title": "Ghulam Mujtaba — Portfolio & Opportunity MCP Server",
+  "description": "Public read-only MCP server and WebMCP-enabled portfolio for Ghulam Mujtaba (Full Stack Developer, AI/ML Specialist, Founder of Megicode & CampusAxis). Query projects, technical articles, engineering services, opportunity fit, and contact/booking links.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ghulammujtaba.com",
+  "serverInfo": {
+    "name": "ghulam-mujtaba-portfolio",
+    "version": "1.0.0"
+  },
+  "transports": [
+    {
+      "type": "streamable-http",
+      "url": "https://ghulammujtaba.com/api/mcp"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ghulammujtaba.com/api/mcp"
+    }
+  ],
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "webmcp": {
+      "supported": true,
+      "interfaces": ["document.modelContext", "navigator.modelContext"],
+      "declarativeForms": ["send_contact_inquiry", "search_portfolio_content"]
+    }
+  },
+  "discovery": {
+    "llmsTxt": "https://ghulammujtaba.com/llms.txt",
+    "llmsFullTxt": "https://ghulammujtaba.com/llms-full.txt",
+    "sitemap": "https://ghulammujtaba.com/sitemap.xml",
+    "rss": "https://ghulammujtaba.com/feed.xml"
+  },
+  "tools": [
+    "get_developer_profile",
+    "search_projects",
+    "search_articles",
+    "list_services",
+    "evaluate_opportunity_fit",
+    "get_resume_and_contact"
+  ]
+}

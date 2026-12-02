@@ -12,6 +12,7 @@ import * as gtag from "../lib/gtag";
 import LoadingAnimation from "../components/LoadingAnimation/LoadingAnimation";
 import TopProgress from "../components/TopProgress/TopProgress";
 import ErrorBoundary from "../components/ErrorBoundary/ErrorBoundary";
+import WebMCPProvider from "../components/WebMCP/WebMCPProvider";
 import "./global.css";
 import "../styles/tokens.css";
 import "../styles/animations.css";
@@ -299,6 +300,7 @@ function MyApp({ Component, pageProps, session }) {
           </ErrorBoundary>
 
           {/* Global UI elements */}
+          <WebMCPProvider />
           <ThemeToggle />
           <CookieConsentBanner />
         </ThemeProvider>

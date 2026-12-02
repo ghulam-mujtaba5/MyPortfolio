@@ -1,8 +1,10 @@
 # All crawlers — default rules
 User-agent: *
 Allow: /
+Allow: /.well-known/
 Allow: /api/media/
 Allow: /api/download-resume
+Allow: /api/mcp
 Disallow: /admin/
 Disallow: /api/
 Disallow: /search
@@ -11,7 +13,7 @@ Disallow: /search
 # bundles under /_next/static/ to render pages properly.
 # Blocking /_next/ causes "Crawled - currently not indexed" issues.
 
-# AI Crawlers — explicitly allowed for LLM indexing and citation
+# AI Crawlers — explicitly allowed for LLM indexing, GEO/AEO citation, and agent discovery
 User-agent: GPTBot
 Allow: /
 
@@ -24,16 +26,37 @@ Allow: /
 User-agent: Claude-Web
 Allow: /
 
+User-agent: ClaudeBot
+Allow: /
+
 User-agent: anthropic-ai
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
+User-agent: GoogleOther
+Allow: /
+
 User-agent: Gemini-Crawl
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 User-agent: CCBot
@@ -48,9 +71,11 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
-# LLM reference files
-# https://ghulammujtaba.com/llms.txt       — concise profile for AI systems
-# https://ghulammujtaba.com/llms-full.txt  — detailed reference for AI systems
+# LLM & Agent / WebMCP reference files
+# https://ghulammujtaba.com/llms.txt              — concise profile for AI systems
+# https://ghulammujtaba.com/llms-full.txt         — detailed reference for AI systems
+# https://ghulammujtaba.com/.well-known/mcp.json  — MCP server discovery manifest
+# https://ghulammujtaba.com/api/mcp               — Streamable HTTP MCP endpoint (read-only)
 
 # Sitemaps — single dynamic sitemap (no stale static file)
 Sitemap: https://ghulammujtaba.com/sitemap.xml
