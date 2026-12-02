@@ -209,12 +209,8 @@ const ProjectsPage = ({ projects = [], projectsError = null }) => {
               <h1 className={styles.heroTitle}>
                 <span>Products I&rsquo;ve Shipped</span>
               </h1>
-              <h2 className={styles.heroSub}>
-                Platforms, client systems, and AI products — built end to end
-              </h2>
               <p className={styles.heroDesc}>
-                Each project is a case study: the problem, my role, what I
-                built, and what shipped — from a student platform used by
+                Each project is a case study — from a student platform used by
                 students across 260+ universities to a commercial system
                 built for a paying client.
               </p>
