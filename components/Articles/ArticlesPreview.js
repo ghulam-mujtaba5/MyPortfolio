@@ -89,7 +89,7 @@ const ArticlesPreview = ({ articles = [] }) => {
       <SectionHeader
         eyebrow="Thinking"
         title="Product & Engineering Insights"
-        lede="Lessons from building and shipping real products — proof of thinking, not just articles."
+        lede="Lessons from building and shipping real products."
         id="insights-title"
       />
       <div className={commonStyles.grid}>

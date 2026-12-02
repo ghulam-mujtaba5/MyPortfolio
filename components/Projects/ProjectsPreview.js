@@ -102,7 +102,7 @@ const ProjectsPreview = ({ projects = [] }) => {
       <SectionHeader
         eyebrow="Proof of work"
         title="Products, not just projects"
-        lede="Platforms and systems that shipped — each one a case study in taking an idea to production."
+        lede="Each one a case study in taking an idea to production."
         id="projects-title"
       />
       <div className={commonStyles.grid}>

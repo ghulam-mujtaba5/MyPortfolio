@@ -48,7 +48,6 @@ const FounderJourney = () => {
       <SectionHeader
         eyebrow="Founder journey"
         title="From student pain to shipped products"
-        lede="The same arc every product follows — idea, design, build, launch — is the arc of the last four years."
         id="journey-title"
       />
       <motion.ol

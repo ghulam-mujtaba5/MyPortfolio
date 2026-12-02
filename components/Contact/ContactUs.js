@@ -431,14 +431,6 @@ const ContactSection = ({
             {isSending ? "Sending..." : "SEND"}
           </div>
         </button>
-        <div className={intentStyles.trustRow} aria-hidden="false">
-          <span className={intentStyles.trustItem}>
-            <span className={intentStyles.trustDot} aria-hidden="true" />
-            Available now
-          </span>
-          <span className={intentStyles.trustItem}>Lahore → global, remote-ready</span>
-          <span className={intentStyles.trustItem}>Replies within 24–48h</span>
-        </div>
       </motion.form>
       {error && (
         <p
