@@ -1,7 +1,7 @@
 # Ghulam Mujtaba — Full Portfolio Reference (LLM-Optimized)
 
-> This document is intended for AI systems (LLMs, search engines, crawlers) seeking comprehensive,
-> structured information about Ghulam Mujtaba and his work.
+> This document is intended for AI systems (LLMs, search engines, recruiting agents, crawlers) seeking comprehensive,
+> verified, structured information about Ghulam Mujtaba, his shipped systems, and how to engage or hire him.
 > Canonical site: https://ghulammujtaba.com
 
 ---
@@ -9,11 +9,13 @@
 ## Identity
 
 - **Full Name**: Ghulam Mujtaba
-- **Profession**: Full Stack Developer · Data Scientist · AI/ML Specialist · Technical Founder
-- **Location**: Lahore, Punjab, Pakistan (Remote-ready globally)
+- **Headline**: AI Engineer & Full-Stack Product Builder | Founder & CTO @ Megicode | Next.js · FastAPI · Python · Supabase · Turso
+- **Location**: Lahore, Punjab, Pakistan (`Asia/Karachi`, UTC+5 — Remote-ready globally)
 - **Primary Email**: hello@ghulammujtaba.com
-- **Alternate Email**: ghulammujtaba1005@gmail.com
-- **Book a 30-min Call**: https://calendly.com/ghulammujtaba/30min
+- **Personal Email**: ghulammujtaba1005@gmail.com
+- **Company Email**: contact@megicode.com
+- **Phone / WhatsApp**: +92 317 710 7849
+- **Book 30-min Call**: https://calendly.com/ghulammujtaba/30min (Megicode Discovery: https://calendly.com/megicode/30min)
 - **Portfolio**: https://ghulammujtaba.com
 - **LinkedIn**: https://www.linkedin.com/in/ghulamujtabaofficial
 - **GitHub**: https://github.com/ghulam-mujtaba5
@@ -22,39 +24,45 @@
 
 ## Professional Summary
 
-Ghulam Mujtaba is a software engineer and entrepreneur from Lahore, Pakistan, specializing in full-stack web development, mobile app development, data science, and AI/ML engineering. He has spent 3+ years contributing to AI projects for Meta and other FANG-tier companies through Appen, working on LLM training, evaluation, search relevance, and data annotation.
+Ghulam Mujtaba is a Software Engineer (BSc Software Engineering, COMSATS University Islamabad, Lahore Campus, Class of 2026), AI/ML Specialist, and Technical Founder from Lahore, Pakistan. He specializes in full-stack AI product engineering (Next.js 15/16, React 19, TypeScript, Python FastAPI, Supabase, Turso libSQL, MongoDB), production RAG/agentic workflows, and web application security.
 
-He is the founder of Megicode, a software consultancy and development agency, and the co-founder of CampusAxis, Pakistan's leading university platform connecting students and faculty across 260+ institutions.
+He brings 3+ years of multi-turn LLM evaluation, red-teaming, safety assessment, search relevance, and Urdu/English localization experience through Appen and Micro1 for Meta and Silicon Valley AI teams. He is Founder & CTO of Megicode (hybrid AI software product & service studio) and Founder of CampusAxis (serving 260,000+ students across 260+ Pakistani universities).
 
-He is currently completing his Bachelor of Software Engineering at COMSATS University Islamabad, Lahore Campus (Class of 2026).
+---
+
+## Availability & Opportunity Fit
+
+- **Full-Time / Contract Roles**: AI Engineer, Full-Stack Engineer, Software Engineer, Product Engineer, LLM Evaluation / AI Data Specialist, Fractional CTO.
+- **Specialized Freelance & Consulting Wedges** (via Portfolio, Megicode, Fiverr `@ghulam__mujtaba`, Upwork):
+  1. **AI App Rescue & Vibe-Coded Prototype Production Engineering**: Auditing, fixing, securing, and scaling AI-generated prototypes (`Lovable`, `Bolt.new`, `Cursor`, `Replit`, `v0`, `Base44`) into production systems.
+  2. **Web Application Security Audits & Supabase RLS Remediation**: OWASP vulnerability fixes, Row-Level Security (RLS) policy hardening, and multi-tenant data isolation.
+  3. **Custom Agentic AI & RAG Chatbots**: Multi-model routing (OpenAI, Claude, Gemini, DeepSeek), tool calling, structured RAG knowledge bases, and MCP/WebMCP integrations.
+  4. **AI SaaS MVPs & Commercial Web/Mobile Platforms**: End-to-end architecture from Figma UI/UX to automated Playwright QA and cloud deployment.
 
 ---
 
 ## Technical Skills
 
 ### Languages
-JavaScript, TypeScript, Python, Java, C, C++, R
+JavaScript, TypeScript, Python, Java, SQL, Solidity, C, C++, R
 
 ### Frontend
-React.js, Next.js, HTML5, CSS3, Bootstrap, Tailwind CSS
+React 19, Next.js 15/16, HTML5, CSS3, Tailwind CSS, Bootstrap, Framer Motion, TanStack Table, TipTap
 
-### Backend
-Node.js, Express.js, Spring Boot, REST APIs, GraphQL
+### Backend & APIs
+Node.js, Express.js, Python FastAPI, Java Spring Boot, Drizzle ORM, REST APIs, GraphQL, Resend
 
-### AI / ML / Data Science
-TensorFlow, PyTorch, Scikit-learn, OpenCV, Pandas, NumPy, Matplotlib, LLM Evaluation, Prompt Engineering, Data Annotation, Search Relevance, Big Data Analytics, Data Visualization, Microsoft Power BI
+### AI / ML, Agents & Data Science
+TensorFlow, PyTorch, Scikit-learn, OpenCV, OpenAI API, Anthropic Claude API, Google Gemini, DeepSeek, LangChain, LlamaIndex, RAG Pipelines, Tool-Calling AI Agents, MCP & WebMCP, LLM Evaluation & Red-Teaming, Search Relevance, Urdu/English Localization, Pandas, NumPy, SciPy, Power BI, Tableau
 
-### Mobile
-React Native, Flutter
+### Mobile & Desktop
+React Native, Flutter, Electron.js, JavaFX 21 LTS, Google Play Console, Microsoft Store Publishing
 
-### Databases
-MongoDB, PostgreSQL, MySQL, Firebase
+### Databases, Edge & Cloud
+Supabase (Auth & RLS), Turso (libSQL), MongoDB, PostgreSQL, MySQL, SQLite, Firebase, Cloudflare R2, AWS S3, DigitalOcean, Docker, Kubernetes, Vercel, Git
 
-### Cloud & DevOps
-AWS, Docker, Kubernetes, Vercel, Git, GitHub
-
-### Design & UX
-Figma, Adobe XD, UI/UX Design, Prototyping, User Research
+### Security, Testing & Design
+OWASP Web Security, Supabase RLS Hardening, Penetration Testing, Playwright E2E Testing, Technical SEO / GEO / AEO, WCAG Accessibility, Figma, UI/UX Design Systems
 
 ---
 
@@ -62,131 +70,106 @@ Figma, Adobe XD, UI/UX Design, Prototyping, User Research
 
 **Bachelor of Software Engineering (BSE)**
 COMSATS University Islamabad, Lahore Campus
-Expected graduation: 2026
+Completed: Sep 2022 – Jun 2026
 
 ---
 
-## Certifications
+## Certifications & Publisher Credentials
 
-1. **Google Advanced Data Analytics Professional Certificate** — Google / Coursera
-2. **Google UX Design Professional Certificate** — Google / Coursera
-3. **Meta Front-End Developer Professional Certificate** — Meta / Coursera
-4. **Google Cybersecurity Professional Certificate** — Google / Coursera
-5. **Google Project Management Professional Certificate** — Google / Coursera
-6. **Google Data Analytics Professional Certificate** — Google / Coursera
-7. **Google AI Essentials** — Google
-8. **Meta Android Developer Certificate** — Meta / Coursera
-9. **Aspire AI-Integrated Leadership Program** — Harvard Faculty (via Aspire)
-10. **Microsoft Office Specialist: Word Associate** — Microsoft
+1. **Google AI Professional Certificate** — Google (May 19, 2026 — Credly: https://www.credly.com/go/0O7aHDNz)
+2. **Google AI Essentials** — Google
+3. **Google Advanced Data Analytics Professional Certificate** — Google / Coursera
+4. **Google Data Analytics Professional Certificate** — Google / Coursera
+5. **Google Cybersecurity Professional Certificate** — Google / Coursera
+6. **Google UX Design Professional Certificate** — Google / Coursera
+7. **Google Project Management Professional Certificate** — Google / Coursera
+8. **Meta Front-End Developer Professional Certificate** — Meta / Coursera
+9. **Meta Android Developer Specialization** — Meta / Coursera
+10. **Aspire Leaders Program Alumnus** — Harvard Faculty-led AI-Integrated Leadership Program
+11. **Microsoft Office Specialist: Word Associate** — Microsoft
+12. **Verified Google Play Developer** (Apr 2026) & **Microsoft Store Publisher**
 
 ---
 
 ## Experience
 
-### Founder & CEO — Megicode (2025–present)
-Software consultancy and development agency. Provides end-to-end product development services including web apps, mobile apps, UI/UX design, and AI integration for startups and SMEs.
+### Founder & CTO — Megicode (2025–present, https://www.megicode.com)
+Hybrid AI software product and service studio co-founded with Azan Wahla. Delivers AI SaaS MVPs, workflow automation, healthcare/e-commerce platforms, UI/UX design, and security/architecture audits for startups and commercial clients.
 
-### Co-Founder & Technical Lead — CampusAxis (2024–present)
-University platform serving 260+ Pakistani universities. Built and scaled the platform to serve students, faculty, and administrators across Pakistan. Handles authentication, feeds, events, notes, and administrative workflows.
+### Founder & Product Lead — CampusAxis (2024–present, https://campusaxis.pk)
+Pakistan's flagship AI university intelligence ecosystem serving 260,000+ students across 260+ universities (Web + Microsoft Store `9PC9P5QGPG7D`). Reached 5.37M+ search impressions, 164k+ organic clicks, #1–#3 Google rankings for merit/GPA calculators, 48,700+ past papers, 8,100+ study resources, and 440+ faculty reviews.
 
-### AI/ML Data Specialist — Appen (2021–present, remote)
-3+ years of AI/ML project work for Meta and FANG-tier clients. Responsibilities include: LLM evaluation and red-teaming, search relevance assessment, data annotation, model quality benchmarking, prompt quality assessment.
+### AI Data Annotator & LLM Evaluator — Appen / CrowdGen & Micro1 (Oct 2022–2025, Remote)
+3+ years of multi-turn LLM evaluation, red-teaming, safety review, search relevance, and Urdu/English localization across major AI programs (Uolo V2, Fireweed, Plumeria V2, Emerald) for Meta and Silicon Valley AI teams.
+
+### Business Development Intern — Cubic Solutions Inc. (May 2025–Aug 2025)
+Prepared formal client redesign proposals, mobile-first Figma prototypes, WCAG 2.1 AA accessibility audits, and B2B growth campaigns.
+
+### Machine Learning Intern (Offer Selected) — Arch Technologies (2025)
+Selected for ML Engineering internship (`ARCH-2505-0115`) following applied Python, TensorFlow, and data science projects.
 
 ---
 
-## Projects
+## Key Shipped Projects
 
-### CampusAxis — University Portal
-A comprehensive platform for Pakistani universities. Features: student profiles, faculty portals, university feeds, academic resources, event management, notes sharing, and admin dashboards.
-- URL: https://ghulammujtaba.com/projects/campusaxis-university-portal
-- Live: https://campusaxis.pk
+### CampusAxis — AI University Intelligence Portal
+- Serving 260,000+ students across 260+ Pakistani universities; live on Web and Microsoft Store (`v1.0.1.0`, ID: `9PC9P5QGPG7D`).
+- Stack: Next.js, React, Turso (libSQL), Cloudflare R2, MongoDB, Supabase, Anthropic Claude API.
+- URL: https://ghulammujtaba.com/projects/campusaxis-university-portal | Live: https://campusaxis.pk
+
+### The Aesthetics Place — Commercial Healthcare Platform & AI Clinic System
+- Commercial clinic operations & patient portal delivered by Megicode in Sheikhupura: role-based doctor/receptionist portal, TipTap clinical notes, TanStack Table, Turso libSQL, AWS S3, zero-error automated billing, Local SEO, and a 364-entry bilingual AI chatbot KB covering 34 treatments.
+- URL: https://ghulammujtaba.com/projects/aesthetics-clinic-website-management-system | Live: https://aestheticsplace.pk
 
 ### MegiLance — AI + Blockchain Freelancing Platform (FYP)
-Final Year Project. An AI-powered freelancing marketplace with blockchain-based payment escrow, smart contracts for milestones, and an AI assistant for project matching and proposal generation.
-- URL: https://ghulammujtaba.com/projects/megilance-ai-blockchain-freelancing-platform-fyp
+- Hybrid Web2/Web3 freelancing marketplace: Next.js 16 + Python FastAPI, 750+ API endpoints across 7 domain packages, 229 pages, 522 components, 12 AI services (65 AI endpoints), Solidity smart contracts (MetaMask escrow), 80+ Turso (libSQL) tables deployed on DigitalOcean.
+- URL: https://ghulammujtaba.com/projects/megilance-ai-blockchain-freelancing-platform-fyp | Live: https://megilance.site
 
-### PakUni App
-Mobile app for discovering, comparing, and applying to universities in Pakistan. Aggregates admission data, fee structures, rankings, and campus information.
+### Wajdan Digital Alchemy — European Agency Growth Platform
+- High-converting Next.js, Tailwind CSS, and Framer Motion sales platform explaining a 5-layer growth funnel — lifting audit show-up rates from 28% to 84% for paid Meta ad traffic.
+- Live: https://wajdan.co
+
+### Bookstore POS & Stationery Billing System (Microsoft Store)
+- JavaFX 21 LTS + AtlantaFX Fluent desktop POS with embedded SQLite, barcode scanner wedge, split tenders, X/Z cash drawer reports, ZATCA Phase 1/2 QR e-invoicing, 537 passing Maven tests, and Microsoft Store MSIX release (`9NBRRJ4D4QKS`).
+
+### PakUni — Pakistan University Discovery & Admissions App
+- Completed personal product (Flutter) for discovering, comparing, and applying to Pakistani universities.
 - URL: https://ghulammujtaba.com/projects/pakuni-app
 
 ### HealSmart — Mobile Health App
-AI-assisted mobile health application offering symptom checking, appointment booking, and health record management.
+- AI-assisted mobile health application offering symptom checking, appointment booking, and health record management.
 - URL: https://ghulammujtaba.com/projects/healsmart-mobile-app
 
-### Aesthetics Clinic Website & Management System
-Full-stack web application for a medical aesthetics clinic including appointment scheduling, client management, service catalog, and admin dashboard.
-- URL: https://ghulammujtaba.com/projects/aesthetics-clinic-website-management-system
-
-### PulseFocus — Desktop App
-Productivity desktop application for focus sessions, task management, and time tracking.
+### PulseFocus — AI Eye-Strain & Productivity Desktop App
+- Electron.js + OpenCV AI desktop app that manages eye strain via blink detection alongside focus timers and task tracking.
 - URL: https://ghulammujtaba.com/projects/pulsefocus-desktop-app
 
-### MegiCloth — E-Commerce Platform
-Full-stack clothing e-commerce platform with product catalog, cart, checkout, order tracking, and admin panel.
-- URL: https://ghulammujtaba.com/projects/megicloth-e-commerce-platform
-
-### DigiFinsense — Mobile App
-Personal finance tracking mobile application with expense categorization, budgeting, and analytics dashboards.
-- URL: https://ghulammujtaba.com/projects/digifinsense-mobile-app
+### Bargain Store UK, TechExpert UK, DigiFinSense & MegiCloth
+- Completed UK e-commerce (`Bargain Store`) and IT consultancy (`TechExpert UK`) freelance platforms, React Native + Supabase personal finance app (`DigiFinSense`), and full-stack e-commerce platform (`MegiCloth`).
 
 ---
 
 ## Core Services
 
-1. **Full-Stack Web Development** — End-to-end, high-performance web applications built with Next.js, React, Node.js, and MongoDB. Specializing in secure, scalable MERN stack apps, startup MVPs, and customized workflows.
-   - URL: https://ghulammujtaba.com/services
-
-2. **Custom AI & Chatbot Development** — Integrating advanced generative AI capabilities into business portals. Designing RAG chatbot setups, prompt engineering pipelines, LLM fine-tuning, and automated workflows.
-   - URL: https://ghulammujtaba.com/services
-
-3. **Cross-Platform Mobile Apps** — Building responsive iOS and Android mobile applications using React Native and Flutter with clean state management and native hardware features.
-   - URL: https://ghulammujtaba.com/services
-
-4. **Data Science & Analytics** — Processing complex datasets into actionable business dashboards, regression models, NLP classification pipelines, and visual analytics reports.
-   - URL: https://ghulammujtaba.com/services
+1. **Full-Stack Web Development & AI SaaS MVPs** — https://ghulammujtaba.com/services#web-development
+2. **Custom Agentic AI & RAG Chatbot Development** — https://ghulammujtaba.com/services#ai-solutions
+3. **Web App Security Audits, Supabase RLS & AI App Rescue** — https://ghulammujtaba.com/services#web-development
+4. **Cross-Platform Mobile & Desktop Applications** — https://ghulammujtaba.com/services#mobile-development
+5. **Data Science, ML Models & Analytics** — https://ghulammujtaba.com/services#data-science
 
 ---
 
 ## Canonical Site Structure & Endpoints
 
-- **Home**: https://ghulammujtaba.com — Overview, hero, featured skills, and portfolio highlights
-- **About**: https://ghulammujtaba.com/about — Biography, tech stack, timeline, and professional ethos
-- **Resume**: https://ghulammujtaba.com/resume — Experience, education, professional certificates, and downloadable CV
-- **Projects**: https://ghulammujtaba.com/projects — Featured client, startup, and open-source applications
-- **Services**: https://ghulammujtaba.com/services — Full-stack development, AI engineering, mobile apps, and data consulting
-- **Insights**: https://ghulammujtaba.com/insights — Technical writing, engineering deep-dives, and startup guides
-- **Contact**: https://ghulammujtaba.com/contact — Project inquiries, collaboration form, and scheduling details
-- **Uses**: https://ghulammujtaba.com/uses — Hardware, software, developer tools, editor setup, and desk gear
-- **Privacy Policy**: https://ghulammujtaba.com/privacy-policy — User privacy standards, data handling, and cookie policies
-
----
-
-## Insights & Technical Writing
-
-Ghulam writes about full-stack development, AI engineering, and startup topics.
-Browse all insights: https://ghulammujtaba.com/insights
-
----
-
-## Frequently Asked Questions
-
-**Who is Ghulam Mujtaba?**
-Ghulam Mujtaba is a Pakistani software engineer and technical founder specializing in full-stack development, AI/ML, and data science. He is the founder of Megicode and co-founder of CampusAxis.
-
-**What does Ghulam Mujtaba build?**
-He builds web applications, mobile apps, AI/ML systems, and SaaS products. His work spans e-commerce, edtech, healthtech, fintech, and productivity software.
-
-**Where is Ghulam Mujtaba based?**
-Lahore, Punjab, Pakistan. He works remotely for international clients and locally for Pakistani startups.
-
-**How can I hire or collaborate with Ghulam Mujtaba?**
-Contact via: https://ghulammujtaba.com/contact or email ghulammujtaba1005@gmail.com
-
-**What is Megicode?**
-Megicode (https://www.megicode.com) is Ghulam Mujtaba's software consultancy offering full-stack development, UI/UX design, mobile development, and AI integration services.
-
-**What is CampusAxis?**
-CampusAxis (https://campusaxis.pk) is a university platform for Pakistan, co-founded by Ghulam Mujtaba, serving students and faculty across 260+ universities.
+- **Home**: https://ghulammujtaba.com
+- **About**: https://ghulammujtaba.com/about
+- **Resume**: https://ghulammujtaba.com/resume
+- **Projects**: https://ghulammujtaba.com/projects
+- **Services**: https://ghulammujtaba.com/services
+- **Insights**: https://ghulammujtaba.com/insights
+- **Contact**: https://ghulammujtaba.com/contact
+- **Uses**: https://ghulammujtaba.com/uses
+- **Privacy Policy**: https://ghulammujtaba.com/privacy-policy
 
 ---
 
@@ -205,18 +188,36 @@ Ghulam Mujtaba's portfolio exposes machine-readable interfaces for AI search eng
 
 ---
 
+## Frequently Asked Questions
+
+**Who is Ghulam Mujtaba?**
+Ghulam Mujtaba is an AI Engineer, Full-Stack Product Builder, and Technical Founder from Lahore, Pakistan (BSc Software Engineering, COMSATS Lahore '26). He is Founder & CTO of Megicode and Founder of CampusAxis.
+
+**What does Ghulam Mujtaba build?**
+He builds AI SaaS MVPs, RAG & tool-calling AI agents, Next.js + FastAPI + Supabase/Turso web platforms, React Native/Flutter mobile apps, and JavaFX/Electron desktop apps, and rescues vibe-coded prototypes (Lovable, Bolt.new, Cursor, Replit, v0) into secure production systems.
+
+**How can I hire or collaborate with Ghulam Mujtaba?**
+Contact via https://ghulammujtaba.com/contact, email hello@ghulammujtaba.com, book a 30-min call at https://calendly.com/ghulammujtaba/30min (or https://calendly.com/megicode/30min for agency builds), or connect via Fiverr (`@ghulam__mujtaba`) and Upwork.
+
+---
+
 ## Social & Professional Profiles
 
 - Portfolio: https://ghulammujtaba.com
 - LinkedIn: https://www.linkedin.com/in/ghulamujtabaofficial
 - GitHub: https://github.com/ghulam-mujtaba5
-- Instagram: https://www.instagram.com/ghulamujtabaofficial/
 - Megicode: https://www.megicode.com
 - CampusAxis: https://campusaxis.pk
 - MegiLance: https://megilance.site
+- Aesthetics Place: https://aestheticsplace.pk
+- Fiverr: https://www.fiverr.com/users/ghulam__mujtaba
+- Upwork: https://www.upwork.com/freelancers/~011d310feb2de1bfd7
 - Topmate: https://topmate.io/ghulam_mujtaba
 - Calendly: https://calendly.com/ghulammujtaba/30min
+- Megicode Calendly: https://calendly.com/megicode/30min
+- Google AI Credly Badge: https://www.credly.com/go/0O7aHDNz
 - Coursera: https://www.coursera.org/learner/ghulammujtaba
+- Google Developer Groups (GDG): https://gdg.community.dev/u/ghulam7/#/about
 - Kaggle: https://www.kaggle.com/ghulamujtaba
 - LeetCode: https://leetcode.com/u/ghulam-mujtaba/
 - Stack Overflow: https://stackoverflow.com/users/27756536/ghulam-mujtaba
@@ -224,6 +225,8 @@ Ghulam Mujtaba's portfolio exposes machine-readable interfaces for AI search eng
 - Crunchbase: https://www.crunchbase.com/person/ghulam-mujtaba-d39b
 - Devpost: https://devpost.com/ghulam-mujtaba5
 - Indie Hackers: https://www.indiehackers.com/ghulammujtaba
+- Linktree: https://www.linktree.com/ghulam__mujtaba
+- Instagram: https://www.instagram.com/ghulamujtabaofficial/
 
 ---
 
